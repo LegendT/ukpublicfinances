@@ -1,16 +1,16 @@
 {
   "note": "Assumptions used by the interactive tools. These are deliberately simple and visible. The budget simulator and translators are educational models, not forecasts.",
   "translator": {
-    "lastUpdated": "2026-10-29",
+    "lastUpdated": "2026-12-02",
     "population": 69500000,
     "adults": 55500000,
     "taxpayers": 36700000,
-    "gdpGbpBillion": 3197,
+    "gdpGbpBillion": 3192,
     "annualBorrowingGbpBillion": 134,
     "annualDebtInterestGbpBillion": 124
   },
   "budgetSimulator": {
-    "lastUpdated": "2026-10-29",
+    "lastUpdated": "2026-12-02",
     "baselineDebtInterest": {
       "metric_name": "Debt interest inside the baseline year's spending",
       "value": 108.7,
@@ -27,7 +27,7 @@
       "totalSpending": 1360,
       "totalRevenue": 1226,
       "borrowing": 134,
-      "debt": 3005
+      "debt": 3058
     },
     "spendingLeversGbpBillion": {
       "health": 222,
@@ -63,7 +63,7 @@
         "source_name": "Modelling assumption for this tool, checked against OBR debt interest and ONS net debt",
         "source_url": "https://obr.uk/download/economic-and-fiscal-outlook-october-2026/",
         "retrieved_date": "2026-10-29",
-        "notes": "An assumption for this model, not a published rate. The OBR charts an effective interest rate on government debt (central government interest net of APF over central government gross debt, Chart 5.7 of the October 2026 outlook) and describes it as around 4 per cent over the forecast, but gives no figure for it in the text; the Commons Library briefing of 12 August 2026 describes the rate only as a trend. The simulator applies its rate to public sector net debt, so the rate is derived on that basis: 4.1%, OBR debt interest of £124bn (October 2026 forecast for 2026-27) over ONS net debt of £3,005bn (end September 2026), which agrees with the OBR's around 4 per cent. That check follows the OBR's illustrative method in The outlook for debt interest spending (25 August 2017), and the OBR calls the method illustrative for good reason: the perimeters differ, because the interest figure is central government interest net of APF while net debt is public sector net debt excluding banks. The rate is an average across the whole stock and sits below the market rate on new borrowing, which the OBR's October forecast assumes at 5.1% for market gilt rates in 2026-27 (Table A.3, financial years). Part of the stock is effectively financed at Bank Rate, 3.9% in 2026-27 on the same table, which is one reason the average is nearer 4% than 5%. Revisit at each OBR forecast, not on market moves.",
+        "notes": "An assumption for this model, not a published rate. The OBR charts an effective interest rate on government debt (central government interest net of APF over central government gross debt, Chart 5.7 of the October 2026 outlook) and describes it as around 4 per cent over the forecast, but gives no figure for it in the text; the Commons Library briefing of 12 August 2026 describes the rate only as a trend. The simulator applies its rate to public sector net debt, so the rate is derived on that basis: 4.1%, OBR debt interest of £124bn (October 2026 forecast for 2026-27) over ONS net debt of £3,005bn (end September 2026), which agrees with the OBR's around 4 per cent. Rechecked on 2 December 2026 against £3,058bn at end October: 4.05%, which still rounds to 4.1%, so the assumption was not moved. That check follows the OBR's illustrative method in The outlook for debt interest spending (25 August 2017), and the OBR calls the method illustrative for good reason: the perimeters differ, because the interest figure is central government interest net of APF while net debt is public sector net debt excluding banks. The rate is an average across the whole stock and sits below the market rate on new borrowing, which the OBR's October forecast assumes at 5.1% for market gilt rates in 2026-27 (Table A.3, financial years). Part of the stock is effectively financed at Bank Rate, 3.9% in 2026-27 on the same table, which is one reason the average is nearer 4% than 5%. Revisit at each OBR forecast, not on market moves.",
         "confidence_level": "estimated"
       },
       "assumedNominalGdpGrowth": {

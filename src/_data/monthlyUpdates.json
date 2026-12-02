@@ -2,6 +2,31 @@
   "note": "Structured monthly summaries of the ONS public sector finances release. The newest entry is shown first and drives the monthly explainer page. Add a new object to the top of 'updates' each month. Figures are as first published in that month's release and are deliberately not updated for later ONS revisions, so older entries will differ from today's estimates. Fetch the current vintage from the ONS time series (series J5II, dataset PUSF) if you need the latest figure.",
   "updates": [
     {
+      "id": "2026-10",
+      "month": "October 2026",
+      "published": "2026-11-20",
+      "source_name": "ONS, Public sector finances, UK: October 2026",
+      "source_url": "https://www.ons.gov.uk/economy/governmentpublicsectorandtaxes/publicsectorfinance/bulletins/publicsectorfinances/october2026",
+      "retrieved_date": "2026-12-02",
+      "confidence_level": "provisional",
+      "headline": "October borrowing was slightly higher than a year earlier, as public spending, including record October debt interest, grew by more than income. Borrowing so far this financial year is still lower than last year.",
+      "borrowing": {
+        "value": 17.0,
+        "unit": "£ billion",
+        "direction": "rose",
+        "vsLastYear": "£0.8 billion more than October 2025",
+        "vsForecast": "£0.8 billion above the OBR's March 2026 forecast of £16.2 billion"
+      },
+      "answers": {
+        "whatChanged": "The government borrowed £17.0 billion in October 2026, the gap between what it spent and what it raised. That was £0.8 billion (5.2%) more than in October 2025 and the third-highest October since monthly records began in 1993, behind 2024 and 2020. It was also £0.8 billion more than the OBR's March 2026 forecast. Net debt reached a provisional £3,058.3 billion at the end of the month, and as a share of the economy it rose to 95.8% of GDP, 1.9 percentage points higher than a year earlier and at levels last seen in the early 1960s.",
+        "borrowingWhy": "Central government borrowed £20.8 billion, almost exactly what it borrowed a year earlier: its receipts rose £6.7 billion, its day-to-day spending rose £7.0 billion and its net investment fell £0.7 billion. The rise in total borrowing came from public corporations, mainly the Bank of England, which offset less of the total than a year earlier (£4.9 billion against £6.1 billion). Local government borrowed £0.2 billion less.",
+        "taxReceipts": "Central government receipts were £93.6 billion, up £6.7 billion (7.7%) on October 2025. Income-related taxes rose 13.6% to £24.7 billion, corporation tax rose 8.5% to £9.6 billion and VAT rose 3.8% to £18.8 billion. National Insurance contributions were £17.9 billion, up 9.1%.",
+        "spending": "Central government day-to-day spending was £99.3 billion, up £7.0 billion (7.6%) on the year, with the rise spread across debt interest, public services and benefits. Interest payable rose £2.8 billion, spending on goods and services £1.9 billion, and net social benefits £1.7 billion to £29.3 billion. Net investment was £0.7 billion lower, at £11.1 billion.",
+        "debtInterest": "Central government interest payable was £11.2 billion in October, £2.8 billion (33.4%) more than a year earlier. That is the highest October since monthly records began in 1997, and only the ninth month on record above £10 billion. The RPI-linked capital uplift on index-linked gilts accounted for £4.2 billion of it, mainly because the RPI rose 0.6% between July and August 2026.",
+        "vsObr": "Borrowing was £0.8 billion above the OBR's forecast for the month. For the financial year so far, borrowing of £111.3 billion is £7.3 billion lower than the same period last year but £3.3 billion above the OBR's forecast. Central government accounts for £1.2 billion of that: its receipts are £10.2 billion ahead of profile (corporation tax £7.0 billion, income tax £5.1 billion and National Insurance £4.2 billion the largest parts), but its spending is £11.4 billion ahead (debt interest £5.7 billion, net investment £3.4 billion and social benefits £2.6 billion). Public corporations account for £1.8 billion and local government for £0.3 billion. The ONS revised borrowing for the year to September down by £3.6 billion, to £94.3 billion, on higher tax receipts and lower spending, and September alone from £24.5 billion to £22.9 billion (series J5II). The forecast compared against is still the OBR's March 2026 one. The OBR published a new forecast on 28 October 2026, but the ONS cannot compare against it until the OBR publishes monthly profiles for it. One month is a weak guide and figures are routinely revised."
+      }
+    },
+    {
       "id": "2026-09",
       "month": "September 2026",
       "published": "2026-10-21",
