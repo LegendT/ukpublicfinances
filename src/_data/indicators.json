@@ -1,20 +1,20 @@
 {
-  "note": "A wider set of public-finance and economic indicators. Status (rising/falling/stable) describes the recent direction of the figure itself, not whether that direction is good or bad. Context matters and is left to the reader. Each record carries the date it was last verified against its own source. The ONS public sector finance, inflation, unemployment and productivity figures were re-verified on 25 October 2026; debt interest, growth and the tax burden moved onto the OBR's October 2026 forecast on 29 October 2026; spending still carries its earlier date. Spending is an estimate, and revenue is derived from it.",
-  "lastUpdated": "2026-10-29",
+  "note": "A wider set of public-finance and economic indicators. Status (rising/falling/stable) describes the recent direction of the figure itself, not whether that direction is good or bad. Context matters and is left to the reader. Each record carries the date it was last verified against its own source. The ONS public sector finance, inflation, unemployment and productivity figures were re-verified on 2 December 2026; debt interest, growth and the tax burden moved onto the OBR's October 2026 forecast on 29 October 2026; spending still carries its earlier date. Spending is an estimate, and revenue is derived from it.",
+  "lastUpdated": "2026-12-02",
   "indicators": [
     {
       "id": "debt-gdp",
       "name": "Debt as a share of GDP",
-      "value": 94.0, "unit": "% of GDP", "status": "stable",
-      "explanation": "Net debt measured against the size of the economy. Down 0.7 percentage points on a year earlier and at levels last seen in the early 1960s; over the past twelve months the ratio has stayed between 92% and 95% (October 2025 to September 2026, series HF6X: low 92.2% in January, high 94.5% in November and June).",
-      "date": "2026-09-30", "source_name": "ONS, Public sector finances, UK: September 2026", "source_url": "https://www.ons.gov.uk/economy/governmentpublicsectorandtaxes/publicsectorfinance/bulletins/publicsectorfinances/september2026", "retrieved_date": "2026-10-25", "confidence_level": "provisional"
+      "value": 95.8, "unit": "% of GDP", "status": "rising",
+      "explanation": "Net debt measured against the size of the economy. Up 1.9 percentage points on a year earlier and at levels last seen in the early 1960s; over the past twelve months the ratio has stayed between 92% and 96% (November 2025 to October 2026, series HF6X: low 92.1% in January, high 95.8% in October, the latest month).",
+      "date": "2026-10-31", "source_name": "ONS, Public sector finances, UK: October 2026", "source_url": "https://www.ons.gov.uk/economy/governmentpublicsectorandtaxes/publicsectorfinance/bulletins/publicsectorfinances/october2026", "retrieved_date": "2026-12-02", "confidence_level": "provisional"
     },
     {
       "id": "borrowing-gdp",
       "name": "Borrowing as a share of GDP",
       "value": 4.4, "unit": "% of GDP", "status": "falling",
-      "explanation": "Annual public sector net borrowing relative to the economy. The published outturn ratio for the financial year ending March 2026, on borrowing of £134.2bn: the ONS annual alignment of September 2026 revised the year up from £129.8bn to £134.3bn, and the September 2026 release (published 21 October 2026) trimmed it by £0.1bn. Down from 5.1% the year before.",
-      "date": "2026-03-31", "source_name": "ONS, Public sector finances, UK: September 2026 (series J5IJ, dataset PUSF)", "source_url": "https://www.ons.gov.uk/economy/governmentpublicsectorandtaxes/publicsectorfinance/timeseries/j5ij/pusf", "retrieved_date": "2026-10-25", "confidence_level": "provisional"
+      "explanation": "Annual public sector net borrowing relative to the economy. The published outturn ratio for the financial year ending March 2026, on borrowing of £134.3bn: the ONS annual alignment of September 2026 revised the year up from £129.8bn to £134.3bn, the September 2026 release (published 21 October 2026) trimmed it by £0.1bn, and the October 2026 release (published 20 November 2026) put the £0.1bn back. Down from 5.1% the year before.",
+      "date": "2026-03-31", "source_name": "ONS, Public sector finances, UK: October 2026 (series J5IJ, dataset PUSF)", "source_url": "https://www.ons.gov.uk/economy/governmentpublicsectorandtaxes/publicsectorfinance/timeseries/j5ij/pusf", "retrieved_date": "2026-12-02", "confidence_level": "provisional"
     },
     {
       "id": "interest",
@@ -26,16 +26,16 @@
     {
       "id": "inflation",
       "name": "Inflation (CPI)",
-      "value": 3.5, "unit": "% per year", "status": "rising",
-      "explanation": "The rate at which consumer prices are rising over the year. Rose to 3.5% in September, up from 3.1% the month before.",
-      "date": "2026-09-30", "source_name": "ONS, Consumer price inflation, UK: September 2026", "source_url": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/consumerpriceinflation/september2026", "retrieved_date": "2026-10-25", "confidence_level": "official"
+      "value": 3.6, "unit": "% per year", "status": "rising",
+      "explanation": "The rate at which consumer prices are rising over the year. Rose to 3.6% in October, up from 3.5% the month before.",
+      "date": "2026-10-31", "source_name": "ONS, Consumer price inflation, UK: October 2026", "source_url": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/consumerpriceinflation/october2026", "retrieved_date": "2026-12-02", "confidence_level": "official"
     },
     {
       "id": "unemployment",
       "name": "Unemployment rate",
-      "value": 4.7, "unit": "% of workforce", "status": "falling",
-      "explanation": "The share of people who want to work and are looking for a job but cannot find one. June to August 2026, down 0.1 percentage points on both the year and the previous quarter.",
-      "date": "2026-08-31", "source_name": "ONS, Labour market overview, UK: October 2026 (series MGSX)", "source_url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/bulletins/uklabourmarket/october2026", "retrieved_date": "2026-10-25", "confidence_level": "provisional"
+      "value": 4.6, "unit": "% of workforce", "status": "falling",
+      "explanation": "The share of people who want to work and are looking for a job but cannot find one. July to September 2026, down 0.4 percentage points on the year and 0.3 on the previous quarter.",
+      "date": "2026-09-30", "source_name": "ONS, Labour market overview, UK: November 2026 (series MGSX)", "source_url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/bulletins/uklabourmarket/november2026", "retrieved_date": "2026-12-02", "confidence_level": "provisional"
     },
     {
       "id": "gdp-growth",
@@ -47,9 +47,9 @@
     {
       "id": "productivity",
       "name": "Productivity (output per hour)",
-      "value": 0.5, "unit": "% growth per year", "status": "stable",
+      "value": 2.5, "unit": "% growth per year", "status": "rising",
       "explanation": "How much is produced per hour worked, against a year earlier. Weak productivity growth limits how fast tax revenue can rise.",
-      "date": "2026-03-31", "source_name": "ONS, Output per hour worked, whole economy, % change on a year earlier, January to March 2026 (series LZVD, dataset PRDY, released 18 August 2026; next release 17 November 2026)", "source_url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/labourproductivity/timeseries/lzvd/prdy", "retrieved_date": "2026-10-25", "confidence_level": "provisional"
+      "date": "2026-09-30", "source_name": "ONS, Output per hour worked, whole economy, % change on a year earlier, July to September 2026 (series LZVD, dataset PRDY, released 17 November 2026; next release 4 March 2027)", "source_url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/labourproductivity/timeseries/lzvd/prdy", "retrieved_date": "2026-12-02", "confidence_level": "provisional"
     },
     {
       "id": "tax-burden",
@@ -63,7 +63,7 @@
       "name": "Government revenue",
       "value": 1226, "unit": "£ billion per year", "status": "rising",
       "explanation": "Total money the government receives, mostly from taxes. Derived by this site as spending minus borrowing until a published total replaces it, so a revision to borrowing moves this figure too.",
-      "date": "2026-03-31", "source_name": "Derived: HM Treasury PESA 2026 total managed expenditure (2025-26 outturn) minus ONS public sector net borrowing for 2025-26 (Public sector finances, UK: September 2026)", "source_url": "https://www.gov.uk/government/statistics/public-expenditure-statistical-analyses-2026", "retrieved_date": "2026-10-25", "confidence_level": "calculated"
+      "date": "2026-03-31", "source_name": "Derived: HM Treasury PESA 2026 total managed expenditure (2025-26 outturn) minus ONS public sector net borrowing for 2025-26 (Public sector finances, UK: October 2026)", "source_url": "https://www.gov.uk/government/statistics/public-expenditure-statistical-analyses-2026", "retrieved_date": "2026-12-02", "confidence_level": "calculated"
     },
     {
       "id": "spending",

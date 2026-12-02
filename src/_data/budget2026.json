@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-10-29",
+  "lastUpdated": "2026-12-02",
   "forecast_name": "OBR, Economic and fiscal outlook, October 2026",
   "forecast_url": "https://obr.uk/download/economic-and-fiscal-outlook-october-2026/",
   "forecast_published": "2026-10-28",
@@ -129,7 +129,7 @@
     "source_url": "https://obr.uk/download/economic-and-fiscal-outlook-october-2026/",
     "retrieved_date": "2026-10-28",
     "confidence_level": "estimated",
-    "outturn_note": "The OBR's 2025-26 borrowing outturn is £134.3 billion; the monthly update elsewhere on this site gives £134.2 billion from a later ONS release.",
+    "outturn_note": "The OBR's 2025-26 borrowing outturn is £134.3 billion; the ONS gives the same £134.3 billion in its October 2026 release, after a month at £134.2 billion.",
     "note": "2025-26 is outturn and still provisional; later years are forecasts. The VsMarch columns come from Table A.10, which stops at 2030-31; the 2031-32 net debt difference (0.6 points) is from paragraph 1.22, and Table A.10 gives no borrowing difference for that year. ggnbPct and ggDebtPct are general government net borrowing and gross debt, the measures used for international comparison and the EU's limits.",
     "years": [
       { "year": "2025-26", "outturn": true, "borrowingGbp": 134.3, "borrowingPct": 4.4, "borrowingVsMarchGbp": 1.6, "netDebtGbp": 2918, "netDebtPct": 93.1, "netDebtVsMarchPct": -1.2, "psnflPct": 81.4, "ggnbPct": 5.4, "ggDebtPct": 102.4 },
