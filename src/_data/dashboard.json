@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-02",
-  "referencePeriod": "October 2026",
+  "lastUpdated": "2026-12-22",
+  "referencePeriod": "November 2026",
   "caveat": "Figures are official data from the Office for National Statistics (ONS) and the Office for Budget Responsibility (OBR), the latest available for each measure; the annual debt interest figure is the OBR's forecast for the current financial year, not an outturn. Public finance figures are provisional and routinely revised. Monthly borrowing is seasonal and should not be multiplied up to estimate a year.",
   "metrics": [
     {
@@ -8,15 +8,15 @@
       "display": "poundsShort",
       "metric_name": "Public sector net debt (excluding public sector banks)",
       "shortLabel": "Public sector net debt",
-      "value": 3058,
+      "value": 3064,
       "unit": "£ billion",
       "explanation": "The headline measure of how much the UK government owes, after subtracting liquid assets. This is the main measure used in the monthly public finance statistics.",
       "whatThisMeans": "Think of it as everything the government has borrowed and not yet repaid, less the cash it holds. It is a stock, a total built up over many years, not a single year's spending. As a share of GDP this is around levels last seen in the early 1960s.",
-      "date": "2026-10-31",
-      "source_name": "ONS, Public sector finances, UK: October 2026",
-      "source_url": "https://www.ons.gov.uk/economy/governmentpublicsectorandtaxes/publicsectorfinance/bulletins/publicsectorfinances/october2026",
-      "retrieved_date": "2026-12-02",
-      "notes": "£3,058.3bn at end October 2026, the latest published cash figure, £161.6bn more than a year earlier. Net debt first exceeded £3 trillion in September 2026. Excludes public sector banks. End-September was revised up £6.4bn to £3,011.4bn in this release, largely on late national accounts data for non-financial public corporations and updated Bank of England data, so debt rose £46.9bn over the month.",
+      "date": "2026-11-30",
+      "source_name": "ONS, Public sector finances, UK: November 2026",
+      "source_url": "https://www.ons.gov.uk/economy/governmentpublicsectorandtaxes/publicsectorfinance/bulletins/publicsectorfinances/november2026",
+      "retrieved_date": "2026-12-22",
+      "notes": "£3,063.5bn at end November 2026 (series HF6W), the latest published cash figure, £137.9bn more than a year earlier. Net debt first exceeded £3 trillion in September 2026. Excludes public sector banks. End-October was revised down £13.3bn to £3,045.0bn in this release, largely on updated estimates for non-financial public corporations and local government (£8.2bn) and the Bank of England (£5.1bn), so debt rose £18.5bn over the month.",
       "confidence_level": "provisional"
     },
     {
@@ -28,11 +28,11 @@
       "unit": "% of GDP",
       "explanation": "Net debt measured against the size of the economy for that period. This matters more than the cash total, because a bigger economy can support more debt.",
       "whatThisMeans": "If debt is around 96% of GDP, the government owes a little less than the economy produces in a year. Economists watch the trend in this ratio rather than the cash figure alone.",
-      "date": "2026-10-31",
-      "source_name": "ONS, Public sector finances, UK: October 2026",
-      "source_url": "https://www.ons.gov.uk/economy/governmentpublicsectorandtaxes/publicsectorfinance/bulletins/publicsectorfinances/october2026",
-      "retrieved_date": "2026-12-02",
-      "notes": "95.8% of GDP at end October 2026, provisionally estimated, 1.9 percentage points higher than a year earlier, 0.4 points above the OBR's March 2026 forecast (the ONS compares against March until the OBR publishes monthly profiles for its October 2026 forecast), and at levels last seen in the early 1960s. End-September was revised from 94.0% to 94.6% in this release, mostly because the monthly GDP estimates now draw on the OBR's October 2026 forecast. Over the past twelve months the ratio has stayed between 92% and 96% (November 2025 to October 2026, series HF6X: low 92.1% in January, high 95.8% in October, the latest month).",
+      "date": "2026-11-30",
+      "source_name": "ONS, Public sector finances, UK: November 2026",
+      "source_url": "https://www.ons.gov.uk/economy/governmentpublicsectorandtaxes/publicsectorfinance/bulletins/publicsectorfinances/november2026",
+      "retrieved_date": "2026-12-22",
+      "notes": "95.8% of GDP at end November 2026 (series HF6X), provisionally estimated, 1.3 percentage points higher than a year earlier, 0.1 points below the OBR's October 2026 forecast (from this release the ONS compares against the October forecast; earlier releases compared against March 2026), and at levels last seen in the early 1960s. End-October was revised from 95.8% to 95.4% in this release, as net debt for the month was revised down £13.3bn, so the headline ratio is unchanged while the month it describes has moved on. Over the past twelve months the ratio has stayed between 92% and 96% (December 2025 to November 2026, series HF6X: low 92.1% in January, high 95.8% in November, the latest month).",
       "confidence_level": "provisional"
     },
     {
@@ -44,11 +44,11 @@
       "unit": "£ per person",
       "explanation": "Total net debt divided by the UK population. A way to picture the scale, not a bill anyone personally owes.",
       "whatThisMeans": "This does not mean each person owes this amount. Government debt is repaid through taxes and borrowing over time, not split between residents.",
-      "date": "2026-10-31",
+      "date": "2026-11-30",
       "source_name": "Calculated from ONS net debt and ONS population estimate",
       "source_url": "https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationestimates",
-      "retrieved_date": "2026-12-02",
-      "notes": "Calculated at build time: net debt (£3,058bn) divided by population estimate (69.5m). Recomputed whenever either input changes.",
+      "retrieved_date": "2026-12-22",
+      "notes": "Calculated at build time: net debt (£3,064bn) divided by population estimate (69.5m). Recomputed whenever either input changes.",
       "confidence_level": "calculated"
     },
     {
@@ -60,11 +60,11 @@
       "period": "2026-27",
       "unit": "£ billion per year",
       "explanation": "What the government pays to service its debt over a year. Affected both by how much is owed and by the interest rate on it.",
-      "whatThisMeans": "Interest is a real cash cost competing with other spending, around 9% of total public spending. Some of it rises and falls with inflation, because a share of UK debt is index-linked. The figure is the OBR's forecast for the current financial year. On the narrower ONS outturn measure, central government net interest payable was £96.8 billion over 2025-26 and £11.2 billion in October 2026 alone, the highest October on record; monthly interest is lumpy, because index-linked gilts are uprated unevenly through the year.",
+      "whatThisMeans": "Interest is a real cash cost competing with other spending, around 9% of total public spending. Some of it rises and falls with inflation, because a share of UK debt is index-linked. The figure is the OBR's forecast for the current financial year. On the narrower ONS outturn measure, central government net interest payable was £96.8 billion over 2025-26 and £8.1 billion in November 2026 alone, the highest November on record; monthly interest is lumpy, because index-linked gilts are uprated unevenly through the year.",
       "date": "2026-10-28",
       "source_name": "OBR, Economic and fiscal outlook, October 2026, Table A.7 (central government debt interest, net of APF)",
       "source_url": "https://obr.uk/download/economic-and-fiscal-outlook-october-2026/",
-      "retrieved_date": "2026-10-28",
+      "retrieved_date": "2026-12-22",
       "notes": "£123.9bn forecast for 2026-27, the current financial year, 3.9% of GDP on the OBR's own basis (Table 5.1). The 2025-26 outturn on the same basis was £108.7bn (3.5% of GDP); the March 2026 forecast had put it at £109.7bn. Includes the inflation uplift on index-linked gilts. The ONS outturn measure is narrower and lower, and carries its own provenance in onsOutturn because it is refreshed monthly while this figure moves only with each OBR forecast. An OBR forecast carries 'estimated', per meta.json; it is not an outturn.",
       "confidence_level": "estimated",
       "onsOutturn": {
@@ -72,10 +72,10 @@
         "value": 96.8,
         "unit": "£ billion, financial year 2025-26",
         "date": "2026-03-31",
-        "source_name": "ONS, Public sector finances, UK: October 2026 (series NMFX, dataset PUSF)",
+        "source_name": "ONS, Public sector finances, UK: November 2026 (series NMFX, dataset PUSF)",
         "source_url": "https://www.ons.gov.uk/economy/governmentpublicsectorandtaxes/publicsectorfinance/timeseries/nmfx/pusf",
-        "retrieved_date": "2026-12-02",
-        "notes": "Twelve months April 2025 to March 2026 summed: £96.8bn, unchanged in the October 2026 release. The latest month, October 2026, was £11.2bn; whatThisMeans quotes it.",
+        "retrieved_date": "2026-12-22",
+        "notes": "Twelve months April 2025 to March 2026 summed: £96.8bn, unchanged in the November 2026 release. The latest month, November 2026, was £8.1bn, the highest November since monthly records began in 1997; whatThisMeans quotes it.",
         "confidence_level": "provisional"
       }
     },
@@ -84,23 +84,23 @@
       "display": "billions",
       "metric_name": "Latest monthly borrowing",
       "shortLabel": "Latest borrowing",
-      "value": 17.0,
+      "value": 8.7,
       "unit": "£ billion",
       "explanation": "How much the government borrowed in the latest month, the gap between what it spent and what it raised.",
-      "whatThisMeans": "Borrowing is a flow (one period's gap), while debt is the stock that builds up over many periods. Monthly borrowing is seasonal (July is usually low, because self-assessment income tax lands that month), so it cannot be multiplied by 12 to get the year. Annual borrowing is around £134 billion.",
-      "date": "2026-10-31",
-      "source_name": "ONS, Public sector finances, UK: October 2026",
-      "source_url": "https://www.ons.gov.uk/economy/governmentpublicsectorandtaxes/publicsectorfinance/bulletins/publicsectorfinances/october2026",
-      "retrieved_date": "2026-12-02",
-      "notes": "£17.0bn in October 2026, £0.8bn more than October 2025 and £0.8bn above the OBR's March 2026 forecast, the third-highest October on record. Borrowing in the financial year to October was £111.3bn, £7.3bn less than the same period last year but £3.3bn above that forecast. September was revised down from £24.5bn to £22.9bn in this release (series J5II). The ONS compares against the March forecast until the OBR publishes monthly profiles for its October 2026 forecast. Excludes public sector banks.",
+      "whatThisMeans": "Borrowing is a flow (one period's gap), while debt is the stock that builds up over many periods. Monthly borrowing is seasonal (July is usually low, because self-assessment income tax lands that month), so it cannot be multiplied by 12 to get the year. Annual borrowing is around £131 billion.",
+      "date": "2026-11-30",
+      "source_name": "ONS, Public sector finances, UK: November 2026",
+      "source_url": "https://www.ons.gov.uk/economy/governmentpublicsectorandtaxes/publicsectorfinance/bulletins/publicsectorfinances/november2026",
+      "retrieved_date": "2026-12-22",
+      "notes": "£8.7bn in November 2026 (series J5II), £1.1bn less than November 2025 and £0.6bn below the OBR's October 2026 forecast, the fourteenth-highest November since monthly records began in 1993. The ONS reduced the month by £5.9bn to record the student loan repayment threshold freeze as a one-off capital transfer. Borrowing in the financial year to November was £117.1bn, £10.8bn less than the same period last year and £8.5bn below that forecast. October was revised down from £17.0bn to £16.4bn in this release, and financial year 2025-26 from £134.3bn to £130.7bn. From this release the ONS compares against the OBR's October 2026 forecast; earlier releases compared against March 2026, so the gaps are not comparable across the two. Excludes public sector banks.",
       "confidence_level": "provisional"
     }
   ],
   "supporting": {
-    "gdp": { "value": 3192, "unit": "£ billion", "notes": "The nominal GDP consistent with the published debt-to-GDP ratio (net debt 3058.3 / 0.958); since the October 2026 release the ONS monthly GDP estimates draw on the OBR's October 2026 forecast. Calendar-year 2025 nominal GDP outturn is about £3,034bn; this measure is used for the translator's share-of-GDP figure." },
+    "gdp": { "value": 3198, "unit": "£ billion", "notes": "The nominal GDP consistent with the published debt-to-GDP ratio (net debt 3063.5 / 0.958); since the October 2026 release the ONS monthly GDP estimates draw on the OBR's October 2026 forecast. Calendar-year 2025 nominal GDP outturn is about £3,048bn (ONS series YBHA, quarterly national accounts of 22 December 2026); this measure is used for the translator's share-of-GDP figure." },
     "population": { "value": 69500000, "unit": "people", "notes": "UK mid-2025 population estimate, 69,483,939 (ONS, Population estimates for the UK, mid-2025, published 1 October 2026)." },
     "adults": { "value": 55500000, "unit": "people", "notes": "Population aged 18 and over, UK mid-2025 estimate, 55,484,667, summed from single years of age 18 to 90 and over (ONS, Population estimates for the UK, mid-2025, table MYE2, published 1 October 2026). The same vintage as the population figure above." },
     "taxpayers": { "value": 36700000, "unit": "people", "notes": "Number of income tax payers (HMRC, tax year 2023-24 outturn, published 15 July 2026). Later years are projections and run several million higher." },
-    "taxReceipts": { "value": 1122, "unit": "£ billion", "notes": "Central government total current receipts, financial year ending March 2026 (ONS). This is not the same as total tax receipts, which are lower at £1,105bn on a National Accounts basis (OBR, Economic and fiscal outlook, October 2026, Table A.5, 2025-26 outturn), because it includes interest, dividends and other non-tax income. Total public sector current receipts are higher still, 40.1% of GDP in 2025-26 on the same outlook (Table A.9), against the £1,226bn the site derives as spending minus borrowing." }
+    "taxReceipts": { "value": 1124, "unit": "£ billion", "notes": "Central government total current receipts, financial year ending March 2026: £1,124.0bn, the twelve months April 2025 to March 2026 summed (ONS series ANBV, dataset PUSF, November 2026 release of 22 December 2026). This is not the same as total tax receipts, which are lower at £1,105bn on a National Accounts basis (OBR, Economic and fiscal outlook, October 2026, Table A.5, 2025-26 outturn), because it includes interest, dividends and other non-tax income. Total public sector current receipts are higher still, £1,232.3bn on ONS series JW2O in the same release and 40.1% of GDP in 2025-26 on the OBR outlook (Table A.9), which is the figure the site uses for total revenue (£1,232bn) since 22 December 2026." }
   }
 }

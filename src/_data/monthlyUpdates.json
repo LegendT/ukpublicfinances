@@ -2,6 +2,31 @@
   "note": "Structured monthly summaries of the ONS public sector finances release. The newest entry is shown first and drives the monthly explainer page. Add a new object to the top of 'updates' each month. Figures are as first published in that month's release and are deliberately not updated for later ONS revisions, so older entries will differ from today's estimates. Fetch the current vintage from the ONS time series (series J5II, dataset PUSF) if you need the latest figure.",
   "updates": [
     {
+      "id": "2026-11",
+      "month": "November 2026",
+      "published": "2026-12-22",
+      "source_name": "ONS, Public sector finances, UK: November 2026",
+      "source_url": "https://www.ons.gov.uk/economy/governmentpublicsectorandtaxes/publicsectorfinance/bulletins/publicsectorfinances/november2026",
+      "retrieved_date": "2026-12-22",
+      "confidence_level": "provisional",
+      "headline": "November borrowing was lower than a year earlier, mainly because the ONS recorded a one-off £5.9 billion gain from the freeze on student loan repayment thresholds. Debt interest was the highest for any November on record. Borrowing so far this financial year is lower than last year and below the OBR's forecast.",
+      "borrowing": {
+        "value": 8.7,
+        "unit": "£ billion",
+        "direction": "fell",
+        "vsLastYear": "£1.1 billion less than November 2025",
+        "vsForecast": "£0.6 billion below the OBR's October 2026 forecast"
+      },
+      "answers": {
+        "whatChanged": "The government borrowed £8.7 billion in November 2026, the gap between what it spent and what it raised. That was £1.1 billion (11.5%) less than in November 2025 and the fourteenth-highest November since monthly records began in 1993. It was also £0.6 billion less than the OBR's October 2026 forecast. Net debt reached a provisional £3,063.5 billion at the end of the month, £137.9 billion more than a year earlier, and as a share of the economy it stood at 95.8% of GDP, 1.3 percentage points higher than a year earlier and at levels last seen in the early 1960s.",
+        "borrowingWhy": "One accounting entry did most of it. The government has frozen the repayment threshold for Plan 2 student loans in England from April 2027, and when the regulations were made on 9 November 2026 the ONS recorded the extra repayments it expects as a £5.9 billion capital transfer from households to central government. That lowers borrowing by the same amount in the month, though no cash has changed hands. Even so, central government borrowed £10.2 billion, £4.6 billion more than a year earlier, because its spending rose faster than its receipts. Local government ran a surplus of £1.8 billion, against borrowing of £3.6 billion a year earlier, largely because of a £5.8 billion capital grant from central government for special educational needs and disabilities services. A grant inside the public sector moves borrowing from one part to another and leaves the total unchanged.",
+        "taxReceipts": "Central government receipts were £91.4 billion, up £3.8 billion (4.3%) on November 2025, with increases across all the larger taxes. Income-related taxes rose 4.3% to £23.4 billion, corporation tax rose 9.5% to £10.0 billion and VAT rose 3.7% to £18.8 billion. National Insurance contributions were £17.3 billion, up 2.5%.",
+        "spending": "Central government day-to-day spending was £92.7 billion, up £9.9 billion (11.9%) on the year, with debt interest the largest part of the rise. Interest payable rose £5.0 billion, spending on goods and services £2.0 billion, and net social benefits £1.9 billion to £28.6 billion. Net investment was £1.7 billion lower, at £5.0 billion: the student loan transfer reduced it by £5.9 billion, and the £5.8 billion grant to local government largely offset that.",
+        "debtInterest": "Central government interest payable was £8.1 billion in November, £5.0 billion (160.8%) more than a year earlier. That is the highest November since monthly records began in 1997. The RPI-linked capital uplift on index-linked gilts accounted for £1.1 billion of it, mainly reflecting the 0.1% rise in the RPI between August and September 2026. Over the financial year so far, interest payable is £80.2 billion, £10.1 billion (14.4%) more than in the same period last year.",
+        "vsObr": "Borrowing was £0.6 billion below the OBR's forecast for the month: central government borrowed £0.9 billion more than forecast and local government £1.4 billion less. For the financial year so far, borrowing of £117.1 billion is £10.8 billion lower than the same period last year and £8.5 billion below the OBR's forecast. Central government accounts for £5.1 billion of that: its spending is £5.8 billion below forecast (goods and services £3.1 billion and net investment £1.9 billion the largest parts) and its receipts £0.8 billion below. Public corporations account for £2.4 billion and local government for £1.0 billion. The forecast compared against is now the OBR's October 2026 one. Earlier releases this year compared against its March 2026 forecast, so this gap cannot be set beside the £3.3 billion above forecast reported for the year to October. The ONS also revised its earlier estimates: borrowing for the year to October is down £2.9 billion, to £108.5 billion, October alone from £17.0 billion to £16.4 billion (series J5II), and the financial year 2025-26 down £3.6 billion, to £130.7 billion, or 4.2% of GDP. One month is a weak guide and figures are routinely revised."
+      }
+    },
+    {
       "id": "2026-10",
       "month": "October 2026",
       "published": "2026-11-20",

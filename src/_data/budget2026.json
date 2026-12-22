@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02",
+  "lastUpdated": "2026-12-22",
   "forecast_name": "OBR, Economic and fiscal outlook, October 2026",
   "forecast_url": "https://obr.uk/download/economic-and-fiscal-outlook-october-2026/",
   "forecast_published": "2026-10-28",
@@ -18,7 +18,7 @@
       "date": "2026-10-28",
       "source_name": "OBR, Economic and fiscal outlook, October 2026, paragraphs 1.24 and 7.17",
       "source_url": "https://obr.uk/download/economic-and-fiscal-outlook-october-2026/",
-      "retrieved_date": "2026-10-28",
+      "retrieved_date": "2026-12-22",
       "confidence_level": "estimated",
       "notes": "The current budget is forecast to be in surplus by £15 billion (0.4 per cent of GDP) in 2029-30. This is £7 billion lower than the £22 billion (0.6 per cent of GDP) when the rules were last formally assessed at Budget 2025. The OBR puts the probability of meeting the mandate at 56 per cent, against 59 per cent at Budget 2025."
     },
@@ -31,7 +31,7 @@
       "date": "2026-10-28",
       "source_name": "OBR, Economic and fiscal outlook, October 2026, paragraphs 1.25 and 7.17",
       "source_url": "https://obr.uk/download/economic-and-fiscal-outlook-october-2026/",
-      "retrieved_date": "2026-10-28",
+      "retrieved_date": "2026-12-22",
       "confidence_level": "estimated",
       "notes": "Met by a margin of £24 billion (0.7 per cent of GDP), unchanged from Budget 2025."
     },
@@ -43,7 +43,7 @@
       "date": "2026-10-28",
       "source_name": "OBR, Economic and fiscal outlook, October 2026, Tables A.9 and A.10 and paragraphs 1.17 to 1.18",
       "source_url": "https://obr.uk/download/economic-and-fiscal-outlook-october-2026/",
-      "retrieved_date": "2026-10-28",
+      "retrieved_date": "2026-12-22",
       "confidence_level": "estimated",
       "notes": "4.2 per cent of GDP. Borrowing is higher than the March forecast in every year; the year-by-year differences are the borrowingVsMarchGbp column of path.years, from Table A.10. The OBR rounds them to 'around £18 billion this year, £16 billion in 2027-28, and an average of £11 billion a year thereafter', and attributes most of the change to higher debt interest."
     },
@@ -56,7 +56,7 @@
       "date": "2026-10-28",
       "source_name": "OBR, Economic and fiscal outlook, October 2026, paragraphs 1.17 and 5.29",
       "source_url": "https://obr.uk/download/economic-and-fiscal-outlook-october-2026/",
-      "retrieved_date": "2026-10-28",
+      "retrieved_date": "2026-12-22",
       "confidence_level": "estimated",
       "notes": "Before Budget measures, debt interest this year was £15 billion higher than the March forecast, driven by higher inflation raising the cost of index-linked gilts (paragraph 1.17)."
     },
@@ -69,7 +69,7 @@
       "date": "2026-10-28",
       "source_name": "OBR, Economic and fiscal outlook, October 2026, paragraph 5.29",
       "source_url": "https://obr.uk/download/economic-and-fiscal-outlook-october-2026/",
-      "retrieved_date": "2026-10-28",
+      "retrieved_date": "2026-12-22",
       "confidence_level": "estimated",
       "notes": "Rises from £124 billion in 2026-27 to £160 billion in 2031-32, an average year-on-year increase of around £7 billion. Driven by new borrowing adding to the stock of debt, and by an average of £184 billion of maturing gilts refinanced each year, usually at higher rates than the debt they replace."
     },
@@ -81,7 +81,7 @@
       "date": "2026-10-28",
       "source_name": "OBR, Economic and fiscal outlook, October 2026, Table A.9 and paragraphs 1.22 and 6.25",
       "source_url": "https://obr.uk/download/economic-and-fiscal-outlook-october-2026/",
-      "retrieved_date": "2026-10-28",
+      "retrieved_date": "2026-12-22",
       "confidence_level": "estimated",
       "notes": "Net debt rises from 95.5 per cent of GDP in 2026-27 to a peak of 97.3 per cent in 2028-29, then falls back to 95.6 per cent in 2031-32. The year-by-year differences from March are the netDebtVsMarchPct column of path.years. In cash it rises every year, from £3,082 billion in 2026-27 to £3,695 billion in 2031-32."
     },
@@ -93,7 +93,7 @@
       "date": "2026-10-28",
       "source_name": "OBR, Economic and fiscal outlook, October 2026, Table A.9",
       "source_url": "https://obr.uk/download/economic-and-fiscal-outlook-october-2026/",
-      "retrieved_date": "2026-10-28",
+      "retrieved_date": "2026-12-22",
       "confidence_level": "estimated",
       "notes": "The measure the government's debt rule uses. Rises to 83.8 per cent in 2027-28 and 2028-29, then falls to 81.7 per cent in 2031-32."
     },
@@ -106,7 +106,7 @@
       "date": "2026-10-28",
       "source_name": "OBR, Economic and fiscal outlook, October 2026, Tables A.1 and A.2",
       "source_url": "https://obr.uk/download/economic-and-fiscal-outlook-october-2026/",
-      "retrieved_date": "2026-10-28",
+      "retrieved_date": "2026-12-22",
       "confidence_level": "estimated",
       "notes": "Calendar year. Up 0.1 percentage points on the March forecast. The OBR describes it as 'around 1¼ per cent'."
     },
@@ -119,7 +119,7 @@
       "date": "2026-10-28",
       "source_name": "OBR, Economic and fiscal outlook, October 2026, Tables A.1 and A.2, paragraph 2.3",
       "source_url": "https://obr.uk/download/economic-and-fiscal-outlook-october-2026/",
-      "retrieved_date": "2026-10-28",
+      "retrieved_date": "2026-12-22",
       "confidence_level": "estimated",
       "notes": "Calendar year. Down 0.5 percentage points on the March forecast, which the OBR attributes to higher energy prices and interest rates. CPI inflation is forecast to peak close to 4 per cent in early 2027."
     }
@@ -127,9 +127,9 @@
   "path": {
     "source_name": "OBR, Economic and fiscal outlook, October 2026, Tables A.9 and A.10",
     "source_url": "https://obr.uk/download/economic-and-fiscal-outlook-october-2026/",
-    "retrieved_date": "2026-10-28",
+    "retrieved_date": "2026-12-22",
     "confidence_level": "estimated",
-    "outturn_note": "The OBR's 2025-26 borrowing outturn is £134.3 billion; the ONS gives the same £134.3 billion in its October 2026 release, after a month at £134.2 billion.",
+    "outturn_note": "The OBR's 2025-26 borrowing outturn is £134.3 billion (4.4 per cent of GDP), as the figures stood at its October 2026 forecast; the ONS has since revised the year down to £130.7 billion (4.2 per cent of GDP), in its November 2026 release of 22 December 2026.",
     "note": "2025-26 is outturn and still provisional; later years are forecasts. The VsMarch columns come from Table A.10, which stops at 2030-31; the 2031-32 net debt difference (0.6 points) is from paragraph 1.22, and Table A.10 gives no borrowing difference for that year. ggnbPct and ggDebtPct are general government net borrowing and gross debt, the measures used for international comparison and the EU's limits.",
     "years": [
       { "year": "2025-26", "outturn": true, "borrowingGbp": 134.3, "borrowingPct": 4.4, "borrowingVsMarchGbp": 1.6, "netDebtGbp": 2918, "netDebtPct": 93.1, "netDebtVsMarchPct": -1.2, "psnflPct": 81.4, "ggnbPct": 5.4, "ggDebtPct": 102.4 },
@@ -156,7 +156,7 @@
     "euro_source_url": "https://www.ecb.europa.eu/ecb/orga/escb/html/convergence-criteria.en.html",
     "accession_source_name": "European Commission, Accession criteria (Copenhagen criteria)",
     "accession_source_url": "https://enlargement.ec.europa.eu/enlargement-policy/glossary/accession-criteria_en",
-    "retrieved_date": "2026-10-29",
+    "retrieved_date": "2026-12-22",
     "confidence_level": "official"
   }
 }

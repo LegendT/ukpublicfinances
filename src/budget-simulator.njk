@@ -11,6 +11,7 @@ eleventyComputed:
 {% set interest = assumptions.budgetSimulator.baselineDebtInterest %}
 {% set netDebt = dashboard.metrics | findBy("id", "net-debt") %}
 {% set spendingRec = indicators.indicators | findBy("id", "spending") %}
+{% set revenueRec = indicators.indicators | findBy("id", "revenue") %}
 
 <div class="page-intro prose">
   <h1>Budget simulator</h1>
@@ -100,7 +101,7 @@ eleventyComputed:
     {# Borrowing cites the net-debt record's release on purpose: no record owns the £ figure
        for the year's borrowing, and UPDATING-DATA step 7 re-reads it from that same release
        every month. #}
-    <li>The starting point is financial year {{ spendingComparisons.fiscalYear }}. Spending is £{{ b.baselineGbpBillion.totalSpending | number }} bn, from {{ spendingRec.source_name }}. It includes roughly £{{ interest.value | number }} bn of debt interest (the OBR's central government figure for that year, from {{ interest.source_name }}). Borrowing is £{{ b.baselineGbpBillion.borrowing | number }} bn, from {{ netDebt.source_name }}. Revenue, £{{ b.baselineGbpBillion.totalRevenue | number }} bn, is spending minus borrowing.</li>
+    <li>The starting point is financial year {{ spendingComparisons.fiscalYear }}. Spending is £{{ b.baselineGbpBillion.totalSpending | number }} bn, from {{ spendingRec.source_name }}. It includes roughly £{{ interest.value | number }} bn of debt interest (the OBR's central government figure for that year, from {{ interest.source_name }}). Revenue is £{{ b.baselineGbpBillion.totalRevenue | number }} bn, from {{ revenueRec.source_name }}. Borrowing, £{{ b.baselineGbpBillion.borrowing | number }} bn, is the difference between the two, and is the figure published in {{ netDebt.source_name }}.</li>
     <li>Debt starts at £{{ b.baselineGbpBillion.debt | number }} bn, from {{ netDebt.source_name }}, for {{ netDebt.date | timeTag | safe }}.</li>
     <li>{{ b.taxNote }}</li>
     <li>{{ b.projection.note }}</li>
