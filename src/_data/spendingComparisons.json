@@ -9,9 +9,9 @@
       "unit": "£ billion per year",
       "source_name": "House of Commons Library, Main Estimates 2025-26 (DHSC)",
       "source_url": "https://commonslibrary.parliament.uk/research-briefings/cdp-2025-0140/",
-      "retrieved_date": "2026-06-11",
+      "retrieved_date": "2026-12-22",
       "confidence_level": "official",
-      "notes": "Total Department of Health and Social Care budget for England, 2025-26 (Resource DEL about £208bn plus Capital DEL about £14bn). The NHS England core budget alone is about £152bn."
+      "notes": "Total Department of Health and Social Care budget for England, 2025-26 (Resource DEL about £208bn plus Capital DEL about £14bn)."
     },
     {
       "id": "education",
@@ -20,9 +20,9 @@
       "unit": "£ billion per year",
       "source_name": "HM Treasury, Public Expenditure Statistical Analyses 2026 (Table 5.2)",
       "source_url": "https://www.gov.uk/government/statistics/public-spending-statistics-release-july-2026",
-      "retrieved_date": "2026-07-21",
+      "retrieved_date": "2026-12-22",
       "confidence_level": "official",
-      "notes": "Total UK public education spending, 2025-26 outturn (£125.7bn), published in PESA 2026 on 8 July 2026. Part of the rise on the previous £120.8bn figure is revision between PESA editions rather than higher spending. The DfE day-to-day budget for England alone is about £101bn."
+      "notes": "Total UK public education spending, 2025-26 outturn (£125.7bn), published in PESA 2026 on 16 July 2026. Part of the rise on the previous £120.8bn figure is revision between PESA editions rather than higher spending. The Department for Education's total budget for England alone was planned at about £101bn for 2025-26: £94.1bn day-to-day and £6.8bn capital (Spending Review 2025, Table B.1, total DEL £100.9bn)."
     },
     {
       "id": "defence",
@@ -31,43 +31,43 @@
       "unit": "£ billion per year",
       "source_name": "HM Treasury, Public Expenditure Statistical Analyses 2026 (Table 1.9)",
       "source_url": "https://www.gov.uk/government/statistics/public-spending-statistics-release-july-2026",
-      "retrieved_date": "2026-07-22",
+      "retrieved_date": "2026-12-22",
       "confidence_level": "official",
-      "notes": "MoD total departmental budget (Total DEL) for 2025-26, £61,994m outturn (about 2% of GDP). On the broader NATO definition, which adds items such as pensions and security funds, UK spending is higher; the government plans to reach 2.5% of GDP by 2027 and 3.5% by 2035. The COFOG defence function is different again, at £65.4bn."
+      "notes": "MoD total departmental budget (Total DEL) for 2025-26, £61,994m outturn (about 2% of GDP). On the broader NATO definition, which adds items such as pensions and security funds, UK spending is higher. The government has committed to 2.5% of GDP from April 2027 (Prime Minister's statement of 25 February 2025; 2.6% once the security and intelligence agencies are counted, as Spending Review 2025 puts it) and to its NATO commitment of 3.5% by 2035, with a target date of 2030 for 3% (Budget 2026, paragraph 7.14). The COFOG defence function is different again, at £65.4bn."
     },
     {
       "id": "state-pension",
       "name": "State pension",
       "value": 146,
       "unit": "£ billion per year",
-      "source_name": "DWP benefit expenditure tables / OBR November 2025",
-      "source_url": "https://obr.uk/forecasts-in-depth/tax-by-tax-spend-by-spend/welfare-spending-pensioner-benefits/",
-      "retrieved_date": "2026-06-11",
+      "source_name": "DWP, Benefit expenditure and caseload tables 2026 (autumn 2026 tables, State Pension sheet and Table 1c)",
+      "source_url": "https://www.gov.uk/government/publications/benefit-expenditure-and-caseload-tables-2026",
+      "retrieved_date": "2026-12-22",
       "confidence_level": "official",
-      "notes": "State pension expenditure forecast for 2025-26 (about £146.1bn), paid to over 12 million pensioners. Up sharply on earlier years, driven by the triple lock."
+      "notes": "State pension expenditure in Great Britain, 2025-26 outturn (£146.2bn), paid to about 13.2 million people, from the tables DWP published on 24 November 2026. The figure was a forecast of about £146.1bn until then. Up sharply on earlier years, driven by the triple lock."
     },
     {
       "id": "social-protection",
       "name": "Welfare and social protection (total)",
       "value": 334,
       "unit": "£ billion per year",
-      "source_name": "DWP benefit expenditure tables / HM Treasury",
-      "source_url": "https://www.gov.uk/government/collections/benefit-expenditure-tables",
-      "retrieved_date": "2026-06-10",
-      "confidence_level": "estimated",
-      "notes": "Total social security spending (DWP benefits, tax credits, Child Benefit). Includes the state pension shown separately above. The broader social-protection function is about £407bn (PESA 2026, 2025-26 outturn)."
+      "source_name": "DWP, Benefit expenditure and caseload tables 2026 (autumn 2026 tables, UK welfare sheet)",
+      "source_url": "https://www.gov.uk/government/publications/benefit-expenditure-and-caseload-tables-2026",
+      "retrieved_date": "2026-12-22",
+      "confidence_level": "official",
+      "notes": "Total UK welfare spending, 2025-26 outturn (£333.8bn): DWP benefits, Northern Ireland social security, and HMRC tax credits and Child Benefit, on the definition the OBR uses (its October 2026 outlook, Table A.7, gives the same £333.8bn). Includes the state pension shown separately above. The broader social-protection function is about £407bn (PESA 2026, Table 5.2, 2025-26 outturn)."
     },
     {
       "id": "tax-receipts",
       "name": "Central government receipts",
       "noun": "",
-      "value": 1122,
+      "value": 1124,
       "unit": "£ billion per year",
-      "source_name": "ONS, Public sector finances, UK: April 2026",
-      "source_url": "https://www.ons.gov.uk/economy/governmentpublicsectorandtaxes/publicsectorfinance/bulletins/publicsectorfinances/april2026",
-      "retrieved_date": "2026-07-21",
-      "confidence_level": "official",
-      "notes": "Central government total current receipts, financial year ending March 2026 (£1,122.8bn). This is everything central government took in, so it is more than total tax receipts, which are £1,108bn on a National Accounts basis (OBR March 2026), and less than total public sector current receipts, which are around £1,235bn."
+      "source_name": "ONS, Public sector finances, UK: November 2026 (series ANBV, dataset PUSF)",
+      "source_url": "https://www.ons.gov.uk/economy/governmentpublicsectorandtaxes/publicsectorfinance/timeseries/anbv/pusf",
+      "retrieved_date": "2026-12-22",
+      "confidence_level": "provisional",
+      "notes": "Central government total current receipts, financial year ending March 2026 (£1,124.0bn, the twelve months April 2025 to March 2026 summed; £1,122.8bn when first published). This is everything central government took in, so it is more than total tax receipts, which are £1,105bn on a National Accounts basis (OBR, October 2026, Table A.5), and less than total public sector current receipts, which are £1,232bn (ONS series JW2O, same release)."
     }
   ]
 }
