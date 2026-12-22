@@ -9,9 +9,9 @@
       "unit": "£ billion per year",
       "source_name": "House of Commons Library, Main Estimates 2025-26 (DHSC)",
       "source_url": "https://commonslibrary.parliament.uk/research-briefings/cdp-2025-0140/",
-      "retrieved_date": "2026-06-11",
+      "retrieved_date": "2026-12-22",
       "confidence_level": "official",
-      "notes": "Total Department of Health and Social Care budget for England, 2025-26 (Resource DEL about £208bn plus Capital DEL about £14bn). The NHS England core budget alone is about £152bn."
+      "notes": "Total Department of Health and Social Care budget for England, 2025-26 (Resource DEL about £208bn plus Capital DEL about £14bn)."
     },
     {
       "id": "education",
@@ -22,7 +22,7 @@
       "source_url": "https://www.gov.uk/government/statistics/public-spending-statistics-release-july-2026",
       "retrieved_date": "2026-12-22",
       "confidence_level": "official",
-      "notes": "Total UK public education spending, 2025-26 outturn (£125.7bn), published in PESA 2026 on 16 July 2026. Part of the rise on the previous £120.8bn figure is revision between PESA editions rather than higher spending. The DfE day-to-day budget for England alone is about £101bn."
+      "notes": "Total UK public education spending, 2025-26 outturn (£125.7bn), published in PESA 2026 on 16 July 2026. Part of the rise on the previous £120.8bn figure is revision between PESA editions rather than higher spending. The Department for Education's total budget for England alone was planned at about £101bn for 2025-26: £94.1bn day-to-day and £6.8bn capital (Spending Review 2025, Table B.1, total DEL £100.9bn)."
     },
     {
       "id": "defence",
